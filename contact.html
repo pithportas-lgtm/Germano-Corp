@@ -1,0 +1,203 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contact Us - Germano Corp</title>
+    <meta name="description" content="Get in touch with the Germano Corp Team. Support, Sales, and General Inquiries.">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Cinzel:wght@400;700&family=Inter:wght@300;400;600;700&display=swap"
+        rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+    <script src="https://unpkg.com/lucide@latest"></script>
+    <style>
+        .contact-section {
+            padding: 4rem 0;
+            max-width: 900px;
+            margin: 0 auto;
+        }
+
+        .contact-intro {
+            text-align: center;
+            margin-bottom: 3rem;
+            color: #d1d1d1;
+            font-size: 1.1rem;
+        }
+
+        .contact-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+            gap: 2rem;
+            margin-bottom: 4rem;
+        }
+
+        .contact-card {
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            text-align: center;
+            padding: 2rem;
+        }
+
+        .contact-card .icon {
+            width: 40px;
+            height: 40px;
+            color: var(--accent-purple);
+            margin-bottom: 1rem;
+        }
+
+        .contact-card h3 {
+            margin-bottom: 0.5rem;
+            color: #fff;
+        }
+
+        .contact-card p,
+        .contact-card a {
+            color: #aaa;
+            font-size: 0.95rem;
+            text-decoration: none;
+            word-break: break-all;
+        }
+
+        .contact-card a:hover {
+            color: var(--accent-purple);
+        }
+
+        .info-section {
+            background: var(--card-bg);
+            border: 1px solid var(--card-border);
+            border-radius: 16px;
+            padding: 2rem;
+            margin-top: 2rem;
+        }
+
+        .info-row {
+            display: flex;
+            justify-content: space-between;
+            flex-wrap: wrap;
+            gap: 2rem;
+        }
+
+        .info-col h4 {
+            color: #fff;
+            margin-bottom: 0.5rem;
+            font-size: 1.1rem;
+        }
+
+        .info-col p {
+            color: #aaa;
+            font-size: 0.95rem;
+        }
+    </style>
+</head>
+
+<body>
+    <div class="background-glob"></div>
+
+    <header>
+        <div class="header-container">
+            <a href="index.html" style="text-decoration: none;">
+                <div class="logo">GERMANO CORP</div>
+            </a>
+            <nav class="nav-menu">
+                <a href="index.html">Home</a>
+                <a href="about.html">About</a>
+                <a href="contact.html" class="active">Contact</a>
+            </nav>
+        </div>
+    </header>
+
+    <main>
+        <section class="hero" style="height: 40vh; min-height: 300px;">
+            <div class="hero-content">
+                <h1 class="fade-in-up">Contact Us</h1>
+                <p class="subtitle fade-in-up delay-1">Get in touch with the Germano Corp Team</p>
+            </div>
+        </section>
+
+        <section class="container contact-section fade-in-up delay-2">
+            <p class="contact-intro">
+                Whether you are a new client looking for a professional setup or an existing partner needing technical
+                assistance, our team is here to help.
+            </p>
+
+            <h2 style="text-align: center; margin-bottom: 2rem; color: #fff; font-family: var(--font-heading);">Support
+                Channels</h2>
+
+            <div class="contact-grid">
+                <!-- WhatsApp -->
+                <div class="contact-card glass-card">
+                    <i data-lucide="message-circle" class="icon"></i>
+                    <h3>WhatsApp Support</h3>
+                    <p>Direct line for urgent matters and onboarding</p>
+                    <a href="https://wa.me/5511994144415" target="_blank"
+                        style="margin-top: 0.5rem; font-weight: bold;">+55 11 99414-4415</a>
+                </div>
+
+                <!-- General Email -->
+                <div class="contact-card glass-card">
+                    <i data-lucide="mail" class="icon"></i>
+                    <h3>General Inquiries</h3>
+                    <p>Contact with the CEO/Company Representative</p>
+                    <a href="mailto:germanocorp01@gmail.com" style="margin-top: 0.5rem;">germanocorp01@gmail.com</a>
+                </div>
+
+                <!-- Sales Email -->
+                <div class="contact-card glass-card">
+                    <i data-lucide="shopping-bag" class="icon"></i>
+                    <h3>Sales & Sales Support</h3>
+                    <p>Direct contact for inquiries related to the Regis sales branch</p>
+                    <a href="mailto:regis.germanocorp@gmail.com"
+                        style="margin-top: 0.5rem;">regis.germanocorp@gmail.com</a>
+                </div>
+            </div>
+
+            <div class="info-section glass-card">
+                <div class="info-row">
+                    <div class="info-col">
+                        <h4>Availability</h4>
+                        <p><strong>Support Hours:</strong> We offer dedicated support 20 hours a day, 7 days a week.</p>
+                        <p style="margin-top: 0.5rem;"><strong>Response Time:</strong> Our average response time for
+                            technical tickets is under 2 hours during operational windows.</p>
+                    </div>
+                    <div class="info-col">
+                        <h4>Headquarters</h4>
+                        <p>Germano Corp Specialized SaaS and Traffic Management Solutions.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        <div class="container footer-content">
+            <div class="footer-logo">GERMANO CORP</div>
+            <div class="footer-links">
+                <div class="col">
+                    <h5>Company</h5>
+                    <a href="about.html">About</a>
+                    <a href="contact.html" style="color: var(--accent-purple);">Contact</a>
+                </div>
+
+                <div class="col">
+                    <h5>Legal</h5>
+                    <a href="terms.html">Terms of Service</a>
+                    <a href="privacy.html">Privacy Policy</a>
+                </div>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <p>&copy; 2024 GERMANO CORP. All rights reserved.</p>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+    <script>
+        lucide.createIcons();
+    </script>
+</body>
+
+</html>
